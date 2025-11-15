@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sofia&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="form-overlay"></div>
+
+<section>
+    <div class="container">
+        <div class="box">
+            <h1 class="page-title" id="page-title">Add book to your Library</h1>
+            <button class="add-book">Add Book</button>
+        </div>
+    </div>
+</section>
+
+<section class="section-form">
+    <div class="container">
+        <div class="add-book-form">
+            <form class="form">
+                <div class="form-box">
+                    <div class="field">
+                        <label>Title</label>
+                        <input id="title" type="text">
+                    </div>
+                    <div class="field">
+                        <label>Author</label>
+                        <input id="author" type="text">
+                    </div>
+                    <div class="field">
+                        <label>Pages</label>
+                        <input id="pages" type="number"></div>
+                    <div class="checkbox-field">
+                        <label>Read status</label>
+                        <input id="read status" type="checkbox">
+                    </div>
+                    <div class="button-container">
+                        <button class="submit-button">Submit</button>
+                        <button type="button" class="close-button">Close</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <div class="library-container">
+
+        </div>
+    </div>
+</section>
+
+</body>
+
+<script src="library.js"></script>
+<script src="modal.js"></script>
+
+</html>
